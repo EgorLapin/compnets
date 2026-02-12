@@ -1,0 +1,11 @@
+domain,rtt_ms,ttl,packet_loss,reachable
+google.com,86.55,118,100,True
+yandex.ru,117.52,54,100,True
+github.com,78.02,56,100,True
+python.org,83.89,59,100,True
+stackoverflow.com,118.44,55,100,True
+wikipedia.org,83.84,57,100,True
+openai.com,110.26,55,100,True
+amazon.com,,,100,False
+microsoft.com,,,100,False
+apple.com,84.77,59,100,True
